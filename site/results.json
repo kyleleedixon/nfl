@@ -421,9 +421,9 @@
  },
  "live": {
   "season": 2026,
-  "acc": 0.7822,
-  "acc_public": 0.7194,
-  "plays": 20576,
+  "acc": 0.781,
+  "acc_public": 0.7193,
+  "plays": 21298,
   "through_week": 12,
   "weeks": [
    {
@@ -494,9 +494,9 @@
    },
    {
     "week": 12,
-    "acc": 0.7878,
-    "acc_public": 0.7105,
-    "plays": 608
+    "acc": 0.7654,
+    "acc_public": 0.7128,
+    "plays": 1330
    }
   ]
  },
