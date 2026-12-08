@@ -1,285 +1,285 @@
 {
  "season": 2026,
- "week": 12,
- "card": "2026_wk12.png",
- "league_acc": 0.8033,
- "league_neutral": 0.7431,
+ "week": 13,
+ "card": "2026_wk13.png",
+ "league_acc": 0.803,
+ "league_neutral": 0.7426,
  "teams": [
   {
    "rank": 1,
    "team": "Bengals",
    "abbr": "CIN",
    "move": 0,
-   "neutral": 0.8151,
-   "acc": 0.8449,
-   "snaps": 265
+   "neutral": 0.816,
+   "acc": 0.846,
+   "snaps": 288
   },
   {
    "rank": 2,
    "team": "Steelers",
    "abbr": "PIT",
    "move": 0,
-   "neutral": 0.7892,
-   "acc": 0.8194,
-   "snaps": 223
+   "neutral": 0.7953,
+   "acc": 0.8203,
+   "snaps": 254
   },
   {
    "rank": 3,
-   "team": "Lions",
-   "abbr": "DET",
-   "move": 1,
-   "neutral": 0.7746,
-   "acc": 0.8023,
-   "snaps": 315
-  },
-  {
-   "rank": 4,
    "team": "Broncos",
    "abbr": "DEN",
    "move": 1,
-   "neutral": 0.7742,
-   "acc": 0.837,
-   "snaps": 279
+   "neutral": 0.7736,
+   "acc": 0.8298,
+   "snaps": 296
+  },
+  {
+   "rank": 4,
+   "team": "Lions",
+   "abbr": "DET",
+   "move": -1,
+   "neutral": 0.7723,
+   "acc": 0.8008,
+   "snaps": 347
   },
   {
    "rank": 5,
    "team": "Colts",
    "abbr": "IND",
-   "move": -2,
+   "move": 0,
    "neutral": 0.7708,
    "acc": 0.8211,
    "snaps": 349
   },
   {
    "rank": 6,
-   "team": "Giants",
-   "abbr": "NYG",
-   "move": 2,
-   "neutral": 0.7645,
-   "acc": 0.8254,
-   "snaps": 276
+   "team": "Eagles",
+   "abbr": "PHI",
+   "move": 4,
+   "neutral": 0.7629,
+   "acc": 0.8498,
+   "snaps": 291
   },
   {
    "rank": 7,
-   "team": "Browns",
-   "abbr": "CLE",
-   "move": 9,
-   "neutral": 0.7639,
-   "acc": 0.8339,
-   "snaps": 305
+   "team": "Buccaneers",
+   "abbr": "TB",
+   "move": 4,
+   "neutral": 0.7626,
+   "acc": 0.8384,
+   "snaps": 257
   },
   {
    "rank": 8,
-   "team": "Panthers",
-   "abbr": "CAR",
-   "move": 1,
-   "neutral": 0.7626,
-   "acc": 0.8264,
-   "snaps": 278
+   "team": "Browns",
+   "abbr": "CLE",
+   "move": -1,
+   "neutral": 0.7619,
+   "acc": 0.8356,
+   "snaps": 315
   },
   {
    "rank": 9,
-   "team": "Rams",
-   "abbr": "LA",
-   "move": -3,
-   "neutral": 0.7576,
-   "acc": 0.8049,
-   "snaps": 330
+   "team": "Bills",
+   "abbr": "BUF",
+   "move": 3,
+   "neutral": 0.7611,
+   "acc": 0.7965,
+   "snaps": 360
   },
   {
    "rank": 10,
-   "team": "Eagles",
-   "abbr": "PHI",
-   "move": 3,
+   "team": "Giants",
+   "abbr": "NYG",
+   "move": -4,
    "neutral": 0.7572,
-   "acc": 0.85,
-   "snaps": 276
+   "acc": 0.8192,
+   "snaps": 313
   },
   {
    "rank": 11,
-   "team": "Buccaneers",
-   "abbr": "TB",
-   "move": 3,
-   "neutral": 0.7564,
-   "acc": 0.8341,
-   "snaps": 234
+   "team": "Panthers",
+   "abbr": "CAR",
+   "move": -3,
+   "neutral": 0.7562,
+   "acc": 0.828,
+   "snaps": 283
   },
   {
    "rank": 12,
-   "team": "Bills",
-   "abbr": "BUF",
-   "move": 7,
-   "neutral": 0.753,
-   "acc": 0.7925,
-   "snaps": 332
+   "team": "Rams",
+   "abbr": "LA",
+   "move": -3,
+   "neutral": 0.7541,
+   "acc": 0.8049,
+   "snaps": 366
   },
   {
    "rank": 13,
    "team": "Falcons",
    "abbr": "ATL",
-   "move": -6,
-   "neutral": 0.752,
-   "acc": 0.8044,
-   "snaps": 250
+   "move": 0,
+   "neutral": 0.7536,
+   "acc": 0.8127,
+   "snaps": 276
   },
   {
    "rank": 14,
-   "team": "Texans",
-   "abbr": "HOU",
-   "move": -3,
-   "neutral": 0.7516,
-   "acc": 0.8003,
-   "snaps": 310
-  },
-  {
-   "rank": 15,
-   "team": "Cowboys",
-   "abbr": "DAL",
-   "move": -5,
-   "neutral": 0.7491,
-   "acc": 0.8053,
+   "team": "Seahawks",
+   "abbr": "SEA",
+   "move": 2,
+   "neutral": 0.7456,
+   "acc": 0.8055,
    "snaps": 283
   },
   {
-   "rank": 16,
-   "team": "Seahawks",
-   "abbr": "SEA",
-   "move": -4,
-   "neutral": 0.7481,
-   "acc": 0.8073,
-   "snaps": 266
-  },
-  {
-   "rank": 17,
+   "rank": 15,
    "team": "Ravens",
    "abbr": "BAL",
-   "move": 0,
+   "move": 2,
    "neutral": 0.7453,
    "acc": 0.8255,
    "snaps": 322
   },
   {
+   "rank": 16,
+   "team": "Texans",
+   "abbr": "HOU",
+   "move": -2,
+   "neutral": 0.7414,
+   "acc": 0.7944,
+   "snaps": 348
+  },
+  {
+   "rank": 17,
+   "team": "Saints",
+   "abbr": "NO",
+   "move": 3,
+   "neutral": 0.7398,
+   "acc": 0.8106,
+   "snaps": 342
+  },
+  {
    "rank": 18,
-   "team": "Chargers",
-   "abbr": "LAC",
+   "team": "Cowboys",
+   "abbr": "DAL",
    "move": -3,
-   "neutral": 0.7405,
-   "acc": 0.7872,
-   "snaps": 289
+   "neutral": 0.739,
+   "acc": 0.7978,
+   "snaps": 295
   },
   {
    "rank": 19,
-   "team": "Saints",
-   "abbr": "NO",
-   "move": -1,
-   "neutral": 0.7329,
-   "acc": 0.8101,
-   "snaps": 307
+   "team": "Jaguars",
+   "abbr": "JAX",
+   "move": 4,
+   "neutral": 0.7379,
+   "acc": 0.7692,
+   "snaps": 290
   },
   {
    "rank": 20,
-   "team": "Commanders",
-   "abbr": "WAS",
-   "move": 0,
-   "neutral": 0.7327,
-   "acc": 0.8019,
-   "snaps": 303
+   "team": "Chargers",
+   "abbr": "LAC",
+   "move": -2,
+   "neutral": 0.7373,
+   "acc": 0.7887,
+   "snaps": 316
   },
   {
    "rank": 21,
-   "team": "Jets",
-   "abbr": "NYJ",
-   "move": 0,
-   "neutral": 0.7323,
-   "acc": 0.797,
-   "snaps": 325
+   "team": "Vikings",
+   "abbr": "MIN",
+   "move": 1,
+   "neutral": 0.7344,
+   "acc": 0.7879,
+   "snaps": 305
   },
   {
    "rank": 22,
-   "team": "Vikings",
-   "abbr": "MIN",
-   "move": 2,
-   "neutral": 0.732,
-   "acc": 0.7855,
-   "snaps": 291
+   "team": "Commanders",
+   "abbr": "WAS",
+   "move": -3,
+   "neutral": 0.7337,
+   "acc": 0.8076,
+   "snaps": 323
   },
   {
    "rank": 23,
-   "team": "Jaguars",
-   "abbr": "JAX",
-   "move": -1,
-   "neutral": 0.7318,
-   "acc": 0.7719,
-   "snaps": 261
-  },
-  {
-   "rank": 24,
    "team": "Packers",
    "abbr": "GB",
    "move": 1,
-   "neutral": 0.726,
-   "acc": 0.8144,
-   "snaps": 219
+   "neutral": 0.7331,
+   "acc": 0.8161,
+   "snaps": 236
+  },
+  {
+   "rank": 24,
+   "team": "Cardinals",
+   "abbr": "ARI",
+   "move": 1,
+   "neutral": 0.7327,
+   "acc": 0.8067,
+   "snaps": 318
   },
   {
    "rank": 25,
-   "team": "Cardinals",
-   "abbr": "ARI",
-   "move": -2,
-   "neutral": 0.7232,
-   "acc": 0.8033,
-   "snaps": 289
+   "team": "Jets",
+   "abbr": "NYJ",
+   "move": -4,
+   "neutral": 0.7323,
+   "acc": 0.797,
+   "snaps": 325
   },
   {
    "rank": 26,
    "team": "49ers",
    "abbr": "SF",
    "move": 0,
-   "neutral": 0.7218,
-   "acc": 0.7739,
-   "snaps": 266
+   "neutral": 0.7128,
+   "acc": 0.7707,
+   "snaps": 296
   },
   {
    "rank": 27,
-   "team": "Chiefs",
-   "abbr": "KC",
+   "team": "Patriots",
+   "abbr": "NE",
    "move": 1,
-   "neutral": 0.7116,
-   "acc": 0.7735,
-   "snaps": 267
+   "neutral": 0.7094,
+   "acc": 0.7721,
+   "snaps": 265
   },
   {
    "rank": 28,
-   "team": "Patriots",
-   "abbr": "NE",
+   "team": "Chiefs",
+   "abbr": "KC",
    "move": -1,
-   "neutral": 0.7095,
-   "acc": 0.7741,
-   "snaps": 241
+   "neutral": 0.701,
+   "acc": 0.7686,
+   "snaps": 301
   },
   {
    "rank": 29,
    "team": "Dolphins",
    "abbr": "MIA",
    "move": 0,
-   "neutral": 0.7047,
-   "acc": 0.7741,
-   "snaps": 254
+   "neutral": 0.7004,
+   "acc": 0.7671,
+   "snaps": 267
   },
   {
    "rank": 30,
    "team": "Titans",
    "abbr": "TEN",
-   "move": 1,
-   "neutral": 0.7042,
-   "acc": 0.7834,
-   "snaps": 213
+   "move": 0,
+   "neutral": 0.6979,
+   "acc": 0.7827,
+   "snaps": 235
   },
   {
    "rank": 31,
    "team": "Raiders",
    "abbr": "LV",
-   "move": -1,
+   "move": 0,
    "neutral": 0.6957,
    "acc": 0.7767,
    "snaps": 299
@@ -289,235 +289,207 @@
    "team": "Bears",
    "abbr": "CHI",
    "move": 0,
-   "neutral": 0.6824,
-   "acc": 0.7528,
-   "snaps": 296
+   "neutral": 0.6805,
+   "acc": 0.7577,
+   "snaps": 313
   }
  ],
  "games": [
   {
-   "team": "Browns",
-   "abbr": "CLE",
-   "opp": "Raiders",
-   "acc": 0.9615,
-   "plays": 52
-  },
-  {
-   "team": "Broncos",
-   "abbr": "DEN",
-   "opp": "Steelers",
-   "acc": 0.9375,
-   "plays": 64
-  },
-  {
-   "team": "Bills",
-   "abbr": "BUF",
-   "opp": "Chiefs",
-   "acc": 0.9107,
-   "plays": 56
+   "team": "Falcons",
+   "abbr": "ATL",
+   "opp": "Lions",
+   "acc": 0.9,
+   "plays": 60
   },
   {
    "team": "Buccaneers",
    "abbr": "TB",
-   "opp": "Panthers",
-   "acc": 0.9091,
-   "plays": 66
-  },
-  {
-   "team": "Eagles",
-   "abbr": "PHI",
-   "opp": "Cowboys",
-   "acc": 0.902,
-   "plays": 51
-  },
-  {
-   "team": "Bengals",
-   "abbr": "CIN",
-   "opp": "Saints",
-   "acc": 0.8696,
-   "plays": 46
-  },
-  {
-   "team": "Ravens",
-   "abbr": "BAL",
-   "opp": "Texans",
-   "acc": 0.8621,
-   "plays": 58
-  },
-  {
-   "team": "Packers",
-   "abbr": "GB",
-   "opp": "Rams",
-   "acc": 0.8421,
-   "plays": 38
-  },
-  {
-   "team": "Saints",
-   "abbr": "NO",
-   "opp": "Bengals",
-   "acc": 0.8065,
-   "plays": 62
-  },
-  {
-   "team": "Lions",
-   "abbr": "DET",
-   "opp": "Bears",
-   "acc": 0.803,
-   "plays": 66
-  },
-  {
-   "team": "Jaguars",
-   "abbr": "JAX",
-   "opp": "Titans",
-   "acc": 0.7963,
+   "opp": "Chargers",
+   "acc": 0.8889,
    "plays": 54
-  },
-  {
-   "team": "Chargers",
-   "abbr": "LAC",
-   "opp": "Patriots",
-   "acc": 0.7941,
-   "plays": 68
-  },
-  {
-   "team": "Seahawks",
-   "abbr": "SEA",
-   "opp": "49ers",
-   "acc": 0.7931,
-   "plays": 58
-  },
-  {
-   "team": "Rams",
-   "abbr": "LA",
-   "opp": "Packers",
-   "acc": 0.791,
-   "plays": 67
-  },
-  {
-   "team": "Giants",
-   "abbr": "NYG",
-   "opp": "Colts",
-   "acc": 0.7907,
-   "plays": 43
-  },
-  {
-   "team": "Falcons",
-   "abbr": "ATL",
-   "opp": "Vikings",
-   "acc": 0.7903,
-   "plays": 62
-  },
-  {
-   "team": "Titans",
-   "abbr": "TEN",
-   "opp": "Jaguars",
-   "acc": 0.7903,
-   "plays": 62
-  },
-  {
-   "team": "Bears",
-   "abbr": "CHI",
-   "opp": "Lions",
-   "acc": 0.7887,
-   "plays": 71
   },
   {
    "team": "Commanders",
    "abbr": "WAS",
+   "opp": "Titans",
+   "acc": 0.86,
+   "plays": 50
+  },
+  {
+   "team": "Bengals",
+   "abbr": "CIN",
+   "opp": "Browns",
+   "acc": 0.8571,
+   "plays": 63
+  },
+  {
+   "team": "Browns",
+   "abbr": "CLE",
+   "opp": "Bengals",
+   "acc": 0.8571,
+   "plays": 49
+  },
+  {
+   "team": "Eagles",
+   "abbr": "PHI",
    "opp": "Cardinals",
-   "acc": 0.7885,
-   "plays": 52
-  },
-  {
-   "team": "Steelers",
-   "abbr": "PIT",
-   "opp": "Broncos",
-   "acc": 0.7857,
-   "plays": 42
-  },
-  {
-   "team": "Jets",
-   "abbr": "NYJ",
-   "opp": "Dolphins",
-   "acc": 0.7843,
-   "plays": 51
-  },
-  {
-   "team": "49ers",
-   "abbr": "SF",
-   "opp": "Seahawks",
-   "acc": 0.7833,
-   "plays": 60
-  },
-  {
-   "team": "Vikings",
-   "abbr": "MIN",
-   "opp": "Falcons",
-   "acc": 0.7736,
-   "plays": 53
+   "acc": 0.8478,
+   "plays": 46
   },
   {
    "team": "Panthers",
    "abbr": "CAR",
-   "opp": "Buccaneers",
-   "acc": 0.7708,
-   "plays": 48
+   "opp": "Vikings",
+   "acc": 0.8478,
+   "plays": 46
   },
   {
-   "team": "Cowboys",
-   "abbr": "DAL",
-   "opp": "Eagles",
-   "acc": 0.7692,
-   "plays": 65
-  },
-  {
-   "team": "Chiefs",
-   "abbr": "KC",
-   "opp": "Bills",
-   "acc": 0.7674,
-   "plays": 43
-  },
-  {
-   "team": "Dolphins",
-   "abbr": "MIA",
-   "opp": "Jets",
-   "acc": 0.7576,
-   "plays": 66
+   "team": "Bills",
+   "abbr": "BUF",
+   "opp": "Patriots",
+   "acc": 0.8462,
+   "plays": 52
   },
   {
    "team": "Cardinals",
    "abbr": "ARI",
-   "opp": "Commanders",
-   "acc": 0.75,
-   "plays": 60
+   "opp": "Eagles",
+   "acc": 0.8462,
+   "plays": 65
   },
   {
-   "team": "Texans",
-   "abbr": "HOU",
-   "opp": "Ravens",
-   "acc": 0.7353,
-   "plays": 68
-  },
-  {
-   "team": "Raiders",
-   "abbr": "LV",
-   "opp": "Browns",
-   "acc": 0.6939,
+   "team": "Packers",
+   "abbr": "GB",
+   "opp": "Saints",
+   "acc": 0.8367,
    "plays": 49
   },
   {
-   "team": "Colts",
-   "abbr": "IND",
-   "opp": "Giants",
-   "acc": 0.6923,
+   "team": "Steelers",
+   "abbr": "PIT",
+   "opp": "Texans",
+   "acc": 0.8302,
+   "plays": 53
+  },
+  {
+   "team": "Bears",
+   "abbr": "CHI",
+   "opp": "Jaguars",
+   "acc": 0.8214,
+   "plays": 56
+  },
+  {
+   "team": "Saints",
+   "abbr": "NO",
+   "opp": "Packers",
+   "acc": 0.8154,
+   "plays": 65
+  },
+  {
+   "team": "Vikings",
+   "abbr": "MIN",
+   "opp": "Panthers",
+   "acc": 0.8088,
+   "plays": 68
+  },
+  {
+   "team": "Chargers",
+   "abbr": "LAC",
+   "opp": "Buccaneers",
+   "acc": 0.8077,
    "plays": 52
+  },
+  {
+   "team": "Rams",
+   "abbr": "LA",
+   "opp": "Chiefs",
+   "acc": 0.8039,
+   "plays": 51
+  },
+  {
+   "team": "Seahawks",
+   "abbr": "SEA",
+   "opp": "Cowboys",
+   "acc": 0.7857,
+   "plays": 56
+  },
+  {
+   "team": "Lions",
+   "abbr": "DET",
+   "opp": "Falcons",
+   "acc": 0.7833,
+   "plays": 60
+  },
+  {
+   "team": "Titans",
+   "abbr": "TEN",
+   "opp": "Commanders",
+   "acc": 0.7759,
+   "plays": 58
+  },
+  {
+   "team": "Broncos",
+   "abbr": "DEN",
+   "opp": "Dolphins",
+   "acc": 0.7619,
+   "plays": 63
   },
   {
    "team": "Patriots",
    "abbr": "NE",
-   "opp": "Chargers",
-   "acc": 0.6667,
-   "plays": 48
+   "opp": "Bills",
+   "acc": 0.75,
+   "plays": 56
+  },
+  {
+   "team": "Giants",
+   "abbr": "NYG",
+   "opp": "49ers",
+   "acc": 0.7455,
+   "plays": 55
+  },
+  {
+   "team": "Jaguars",
+   "abbr": "JAX",
+   "opp": "Bears",
+   "acc": 0.7419,
+   "plays": 62
+  },
+  {
+   "team": "49ers",
+   "abbr": "SF",
+   "opp": "Giants",
+   "acc": 0.7377,
+   "plays": 61
+  },
+  {
+   "team": "Chiefs",
+   "abbr": "KC",
+   "opp": "Rams",
+   "acc": 0.7213,
+   "plays": 61
+  },
+  {
+   "team": "Texans",
+   "abbr": "HOU",
+   "opp": "Steelers",
+   "acc": 0.7143,
+   "plays": 49
+  },
+  {
+   "team": "Cowboys",
+   "abbr": "DAL",
+   "opp": "Seahawks",
+   "acc": 0.6964,
+   "plays": 56
+  },
+  {
+   "team": "Dolphins",
+   "abbr": "MIA",
+   "opp": "Broncos",
+   "acc": 0.6739,
+   "plays": 46
   }
  ]
 }
